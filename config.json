@@ -14,10 +14,10 @@
     ]
   },
   "arm64": {
-    "url": "https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005032_arm64.apk",
-    "md5": "9ed2fbdd906f02e11a2d626086122786",
-    "versionName": "8.0.80",
-    "version": "671109170",
+    "url": "https://dldir1v6.qq.com/weixin/android/weixin8081android3220_0x28005110_arm64.apk",
+    "md5": "1f3163e891bd2c3ed09ab5069bc20892",
+    "versionName": "8.0.81",
+    "version": "671109392",
     "textList": [
       "优化了一些已知问题."
     ],
