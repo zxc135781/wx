@@ -10,8 +10,8 @@ cb({
 	},	// 32位安装包配置，格式与之前一致
 
 	arm64: {
-		url:"https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005131_arm64.apk", //随便改
-		md5:"00b2ac116be57281852b593c8cc5e629", //记得更新
+		url:"https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005131_arm64_1.apk", //随便改
+		md5:"9e6c27838de5ec996cf67f5843dcfc2f", //记得更新
 		versionName:"8.0.81",
 		version:"671109425", //clientVersion 10进展，记得更新
 		direct:1, //是否不经确认就下载包
