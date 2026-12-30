@@ -14,10 +14,10 @@
     ]
   },
   "arm64": {
-    "url": "https://dldir1v6.qq.com/weixin/android/weixin8082android3240_0x28005212_arm64.apk",
-    "md5": "8daebbbf2a44830aeba7e3d4ae2fd564",
+    "url": "https://dldir1v6.qq.com/weixin/android/weixin8082android3240_0x28005213_arm64.apk",
+    "md5": "b059e2b492c70f15d22c5a2635222e09",
     "versionName": "8.0.82",
-    "version": "671109650",
+    "version": "671109651",
     "textList": [
       "优化了一些已知问题."
     ],
